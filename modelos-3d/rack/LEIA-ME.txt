@@ -1,0 +1,19 @@
+STACK — Rack com três servidores removíveis
+
+TRIPO
+Abra Multi-View to 3D e gere uma peça por vez. Em Tripo/rack, carregue frente.png, esquerda.png, costas.png e direita.png nos campos correspondentes. Faça uma geração separada com Tripo/modulo. As pastas Tripo/botao e Tripo/clipe contêm vistas dos acessórios. A imagem stack-rack-montado.png é uma referência de montagem; para evitar que o Tripo funda as peças, use as vistas individuais nas gerações.
+
+IMPRESSÃO DE TESTE
+A pasta 3D contém quatro STLs em milímetros, produzidos diretamente da geometria dimensionada. Importe a 100% no fatiador e confira as dimensões. Os STLs do rack e do módulo estão com o fundo voltado para a mesa. Botão e clipe estão com a face externa voltada para a mesa. Para um rack completo, imprima uma estrutura e três cópias de cada peça restante. Botão de estado e clipe de controle usam filamentos coloridos à escolha.
+
+MEDIDAS DO MODELO MONTADO
+Estrutura — 90 mm de largura × 50 mm de profundidade × 83 mm de altura.
+Módulo sem acessórios — 70 mm de largura × 43,5 mm de profundidade × 21 mm de altura.
+Baia — 70,7 mm de largura interna e 21,7 mm de altura interna. Isso deixa 0,35 mm de cada lado e 0,7 mm acima quando o módulo está apoiado na prateleira.
+Botão — pino de 10 mm e alojamento de 10,7 mm de diâmetro.
+Clipe — lingueta de 3,10 × 6,00 mm e rasgo de 3,70 × 6,70 mm.
+
+VERIFICAÇÃO
+A estrutura foi conferida por espelhamento. Os quatro sólidos foram verificados e a inserção foi conferida digitalmente nas três baias. O botão e o clipe têm encaixe deslizante; a retenção e a folga final precisam de uma prova física com o filamento escolhido. A reconstrução do Tripo pode alterar as dimensões. Use os STLs inclusos como referência dimensional.
+
+O arquivo gerar-modelos.py contém a geometria e as medidas usadas para gerar os STLs e as vistas.
